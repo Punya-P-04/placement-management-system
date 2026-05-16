@@ -1,0 +1,12 @@
+# React
+frontend/node_modules/
+
+# Spring Boot
+backend/sms/target/
+
+# IDE files
+.vscode/
+.idea/
+
+# Environment files
+.env
