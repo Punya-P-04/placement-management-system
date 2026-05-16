@@ -1,119 +1,120 @@
-# 🚀 Placement Management System
+# 💼 Placement Management System
 
-A full-stack Placement Management System developed using **React.js** and **Spring Boot** to streamline student placement activities, user management, and recruitment workflows through a modern web interface and RESTful backend architecture.
-
----
-
-## 📌 Project Overview
-
-The Placement Management System is designed to simplify and digitize placement-related operations within educational institutions. The application provides a centralized platform for managing student records, authentication, and user interactions through a responsive frontend and scalable backend.
-
-This project follows a clean full-stack architecture with:
-
-* **React.js** for the frontend UI
-* **Spring Boot** for backend REST APIs
-* **MySQL/PostgreSQL** for database management
-* **Maven** for dependency management
+A full-stack web application designed to simplify and manage placement-related activities through a centralized platform. The system provides seamless interaction between the frontend and backend using REST APIs, enabling efficient handling of student data and placement operations.
 
 ---
 
-# 🛠️ Tech Stack
+# ⚒️ Tech Stack
 
-## Frontend
+### Frontend
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Axios
 
-* React.js
-* JavaScript
-* HTML5
-* CSS3
-* Axios
+### Backend
+- Java
+- Spring Boot
+- Spring Data JPA
+- REST APIs
+- Maven
 
-## Backend
-
-* Java
-* Spring Boot
-* Spring Data JPA
-* REST API
-* Maven
-
-## Database
-
-* MySQL / PostgreSQL
-
-## Tools & Platforms
-
-* Git
-* GitHub
-* VS Code
-* Eclipse / STS
+### Database
+- PostgreSQL
 
 ---
 
-# ✨ Features
+# 📌 Features
 
-✅ User Registration & Login
-✅ Student Record Management
-✅ Add, Update & Delete Users
-✅ RESTful API Integration
-✅ Responsive Frontend Interface
-✅ Backend Database Connectivity
-✅ Modular Full-Stack Architecture
+- Student profile management
+- Placement registration and tracking
+- User authentication system
+- CRUD operations for student records
+- REST API communication
+- Responsive frontend interface
+- PostgreSQL database integration
 
 ---
 
-# ⚙️ Installation & Setup
+# 🧩 System Architecture
 
-## 1️⃣ Clone Repository
+- React.js for frontend development
+- Spring Boot for backend services
+- REST APIs for client-server communication
+- PostgreSQL for database management
+- Maven for dependency management
 
-```bash id="2gw4me"
+---
+
+# 🔧 Getting Started
+
+## Prerequisites
+
+- Java JDK
+- Maven
+- Node.js & npm
+- PostgreSQL
+
+---
+
+## Database Setup
+
+Create a PostgreSQL database before running the backend.
+
+```sql
+CREATE DATABASE placement_management;
+```
+
+Update your database credentials inside:
+
+```bash
+src/main/resources/application.properties
+```
+
+Example:
+
+```properties
+spring.datasource.url=jdbc:postgresql://localhost:5432/placement_management
+spring.datasource.username=your_username
+spring.datasource.password=your_password
+```
+
+---
+
+## Clone the Repository
+
+```bash
 git clone https://github.com/Punya-P-04/placement-management-system.git
 ```
 
 ---
 
-## 2️⃣ Backend Setup
+## Backend Setup
 
-Navigate to backend folder:
-
-```bash id="9gqpxm"
+```bash
 cd backend
-```
-
-Run Spring Boot application:
-
-```bash id="byjrq6"
 mvn spring-boot:run
 ```
 
 Backend runs on:
 
-```bash id="c8d1lg"
+```bash
 http://localhost:8080
 ```
 
 ---
 
-## 3️⃣ Frontend Setup
+## Frontend Setup
 
-Navigate to frontend folder:
-
-```bash id="nnjlj6"
+```bash
 cd frontend
-```
-
-Install dependencies:
-
-```bash id="2e6j7t"
 npm install
-```
-
-Run React app:
-
-```bash id="zbjlwm"
 npm start
 ```
 
 Frontend runs on:
 
-```bash id="4f2lsk"
+```bash
 http://localhost:3000
 ```
